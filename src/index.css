@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Oswald", sans-serif;
+  --font-sans: "Work Sans", system-ui, -apple-system, sans-serif;
+  --font-signature: "Allura", cursive;
+}
+
+@layer base {
+  html {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: "Work Sans", system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #000000;
+    color: #ffffff;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: "Oswald", sans-serif;
+    letter-spacing: 0.03em;
+  }
+
+  :focus-visible {
+    outline: 2px solid #c9ccd3;
+    outline-offset: 3px;
+  }
+}
+
+.font-display {
+  font-family: "Oswald", sans-serif;
+}
+
+.font-signature {
+  font-family: "Allura", cursive;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Palo da barbiere animato (rispetta prefers-reduced-motion) */
+.barber-pole-stripes {
+  background: repeating-linear-gradient(
+    -35deg,
+    #d0202f 0px,
+    #d0202f 14px,
+    #ffffff 14px,
+    #ffffff 28px,
+    #2f55c8 28px,
+    #2f55c8 42px,
+    #ffffff 42px,
+    #ffffff 56px
+  );
+  background-size: 100% 79px;
+  animation: barber-pole-scroll 2.6s linear infinite;
+  will-change: background-position;
+}
+
+@keyframes barber-pole-scroll {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 0 79px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .barber-pole-stripes {
+    animation: none;
+  }
+}

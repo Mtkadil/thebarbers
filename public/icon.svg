@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <rect width="192" height="192" fill="#000000" />
+  <rect x="8" y="8" width="176" height="176" fill="none" stroke="#c9ccd3" stroke-width="4" />
+  <rect x="28" y="34" width="12" height="124" fill="#d0202f" />
+  <rect x="152" y="34" width="12" height="124" fill="#2f55c8" />
+  <text
+    x="96"
+    y="112"
+    text-anchor="middle"
+    fill="#ffffff"
+    font-family="sans-serif"
+    font-weight="700"
+    font-size="44"
+    letter-spacing="2"
+  >TB</text>
+</svg>

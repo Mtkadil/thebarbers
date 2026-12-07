@@ -1,0 +1,6 @@
+{
+  "name": "The Barbers Fossano",
+  "description": "The Barbers a Fossano: due negozi, The Barbers Hamza in Via Emanuele Filiberto 6b e The Barbers Simo in Via Orfanotrofio 3c. Taglio uomo, barba e prenotazione online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
